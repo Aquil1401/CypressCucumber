@@ -1,0 +1,7 @@
+{
+    "invalidUser": {
+        "username": "invalidUser",
+        "password": "wrongPassword",
+        "expectedMessage": "Invalid credentials"
+    }
+}

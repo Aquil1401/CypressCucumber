@@ -1,0 +1,31 @@
+{
+  "name": "cypresscucumber",
+  "version": "2.0.0",
+  "description": "Cucumber Framework",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress open"
+  },
+  "repository": {
+    "type": "git",
+    "url": "CypressCucumber"
+  },
+  "keywords": [
+    "cypress",
+    "cucumber",
+    "bdd"
+  ],
+  "author": "Md Aquil",
+  "license": "ISC",
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^23.2.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.7",
+    "cypress": "^15.6.0",
+    "dotenv": "^17.2.3"
+  },
+  "cypress-cucumber-preprocessor": {
+    "stepDefinitions": [
+      "cypress/e2e/step_definitions/**/*.{js,ts,tsx,mjs}"
+    ]
+  }
+}

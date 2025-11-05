@@ -1,0 +1,6 @@
+{
+    "usernameField": "input[placeholder='Username']",
+    "passwordField": "input[placeholder='Password']",
+    "loginButton": "button[type=submit]",
+    "invalidMessage": ".oxd-alert-content-text"
+}
